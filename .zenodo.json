@@ -1,0 +1,13 @@
+{
+  "title": "AtlasShield",
+  "description": "Arduino shield (expansion board) to interface with Atlas scientific boards and sensors.",
+  "upload_type": "other",
+  "creators": [
+    {
+      "name": "Wickert, Andy",
+      "affiliation": "University of Minnesota, Department of Earth Science",
+      "orcid": "0000-0002-9545-3365"
+    }
+  ],
+  "license": "cc-by-sa-4.0"
+}
